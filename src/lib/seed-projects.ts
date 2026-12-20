@@ -10,7 +10,8 @@ function project(
   category: Project["category"],
   description: string,
   palette: string[],
-  featured = false
+  featured = false,
+  aspectRatio = 1.33
 ): Project {
   return {
     id: `seed-${String(index).padStart(2, "0")}`,
@@ -23,7 +24,7 @@ function project(
     technologies: [category],
     featured,
     palette,
-    aspect_ratio: 1.33,
+    aspect_ratio: aspectRatio,
     created_at: now,
     updated_at: now,
   };
@@ -58,4 +59,10 @@ export const seedProjects: Project[] = [
   project(26, "Grain Detail", "img_1566.jpg", "details", "Detalle con énfasis en textura, contraste y tono visual de book.", ["#101010", "#b00020", "#b9a088", "#eee8df"]),
   project(27, "Natural Energy", "img_1567.jpg", "portrait", "Retrato natural con expresión abierta, energía y claridad visual.", ["#121212", "#d62828", "#b69f87", "#f3eee6"]),
   project(28, "Volume Series 02", "img_1568.jpg", "series", "Cierre de serie con dirección consistente, actitud extrovertida y carácter visual.", ["#151515", "#ba181b", "#a99178", "#f0e8dd"]),
+  project(29, "Blue-and-Yellow Macaw", "img_1569.jpg", "series", "Mural de guacamaya azul y amarilla sobre rama, panel diurno pintado a mano en marco de puerta.", ["#0b6fa4", "#f2c230", "#1d7a4f", "#f4efe8"], false, 0.75),
+  project(30, "Sun and Moon", "img_1570.jpg", "editorial", "Mural de sol y luna en un mismo rostro: el día y la noche unidos sobre el dintel.", ["#f2b705", "#1b2a4a", "#8a8d91", "#f4efe8"], false, 0.75),
+  project(31, "Scarlet Macaw in Flight", "img_1571.jpg", "series", "Guacamaya roja en vuelo entre nubes, panel diurno del mural pintado a mano.", ["#2f9be8", "#c1272d", "#f4f6f8", "#274156"], false, 0.75),
+  project(32, "Great Horned Owl", "img_1572.jpg", "portrait", "Búho cornudo de mirada amarilla intensa con un ave pequeña bajo su rama, panel nocturno del mural.", ["#1e2a44", "#8a6b4f", "#f2c230", "#efe8dc"], false, 0.75),
+  project(33, "Barn Owl at Night", "img_1573.jpg", "series", "Lechuza en vuelo bajo un cielo estrellado con constelaciones y nubes, panel nocturno del mural.", ["#16233f", "#c8b299", "#8a8d91", "#f1ece4"], false, 0.75),
+  project(34, "Small Bird Detail", "img_1574.jpg", "details", "Detalle del ave pequeña posada en su rama, acercamiento del panel nocturno del mural.", ["#232c44", "#8a6b4f", "#2e7d46", "#ece6dc"], false, 0.75),
 ];
