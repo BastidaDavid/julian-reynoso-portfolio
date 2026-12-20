@@ -65,4 +65,7 @@ export const seedProjects: Project[] = [
   project(32, "Great Horned Owl", "img_1572.jpg", "portrait", "Búho cornudo de mirada amarilla intensa con un ave pequeña bajo su rama, panel nocturno del mural.", ["#1e2a44", "#8a6b4f", "#f2c230", "#efe8dc"], false, 0.75),
   project(33, "Barn Owl at Night", "img_1573.jpg", "series", "Lechuza en vuelo bajo un cielo estrellado con constelaciones y nubes, panel nocturno del mural.", ["#16233f", "#c8b299", "#8a8d91", "#f1ece4"], false, 0.75),
   project(34, "Small Bird Detail", "img_1574.jpg", "details", "Detalle del ave pequeña posada en su rama, acercamiento del panel nocturno del mural.", ["#232c44", "#8a6b4f", "#2e7d46", "#ece6dc"], false, 0.75),
+  project(35, "Pyramid Diorama — Detail", "img_1575.jpg", "series", "Diorama de pirámide mesoamericana con figuras de plumas de colores: acercamiento lateral de la pieza escultórica.", ["#7a7d7a", "#2e7d46", "#e8542f", "#274156"], false, 0.56),
+  project(36, "Pyramid Diorama — Angle", "img_1576.jpg", "series", "Vista en ángulo del diorama de la pirámide: escalinata, templo superior y cielo pintado al fondo.", ["#7a7d7a", "#2f9be8", "#e8542f", "#8a5a3b"], false, 0.56),
+  project(37, "Pyramid Diorama — Front", "img_1577.jpg", "series", "Vista frontal del diorama: la escalinata central flanqueada por dos figuras con penachos de plumas.", ["#7a7d7a", "#2f9be8", "#e8542f", "#2e7d46"], false, 0.56),
 ];
